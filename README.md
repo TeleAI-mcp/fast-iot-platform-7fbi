@@ -1,2 +1,3 @@
-# fast-iot-platform-7fbi
-IoT device management platform for modern development workflows
+# Fast Iot Platform 7Fbi
+
+A IoT device management platform for modern development workflows.
